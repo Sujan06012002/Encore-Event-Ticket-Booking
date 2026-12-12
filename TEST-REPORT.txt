@@ -1,0 +1,56 @@
+
+> test
+> node --import tsx --test tests/*.test.ts
+
+✔ registration cannot elevate privileges (177.736348ms)
+✔ login issues a bearer token and protects events (89.107336ms)
+✔ admin can create and users can only read (84.452053ms)
+✔ combined filters and inclusive price boundaries (6.056279ms)
+✔ updates respect unique codes and seat changes require admin (8.86309ms)
+✔ reject 0 without seat changes (2.981524ms)
+✔ reject -1 without seat changes (2.801051ms)
+✔ reject 1.5 without seat changes (2.323651ms)
+✔ reject 6 without seat changes (2.835063ms)
+✔ reject "2" without seat changes (2.406826ms)
+✔ reject null without seat changes (2.269659ms)
+✔ past events cannot be booked (1.756453ms)
+✔ competing requests cannot oversell (3.887032ms)
+✔ private booking history preserves purchase price (5.906864ms)
+✔ only owner can return seats exactly once (5.036319ms)
+✔ cannot cancel after start (6.537366ms)
+✔ only admin can delete unbooked event (3.733241ms)
+✔ stale admin form cannot undo a reservation (7.144233ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 758.788619
+
+> build
+> tsc && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 2229 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                    0.40 kB │ gzip:  0.28 kB
+dist/assets/space-grotesk-vietnamese-wght-normal-D0rl6rjA.woff2    6.71 kB
+dist/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2          8.39 kB
+dist/assets/manrope-greek-wght-normal-DYTlBpHj.woff2               9.27 kB
+dist/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2           14.35 kB
+dist/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2          15.16 kB
+dist/assets/space-grotesk-latin-ext-wght-normal-D9tNdqV9.woff2    18.94 kB
+dist/assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2        22.29 kB
+dist/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2              24.53 kB
+dist/assets/index-DSgEUIT3.css                                    15.26 kB │ gzip:  6.24 kB
+dist/assets/index-zPUzA8BH.js                                    238.97 kB │ gzip: 75.16 kB
+✓ built in 2.09s
+
+> ui
+> node --import tsx smoke.ts
+
+PASS registration, search, booking, cancellation, admin login, edit, add seats, mobile width

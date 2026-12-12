@@ -1,0 +1,49 @@
+User
+[Attachment: Event Ticket Booking System Incubyte Assessment.pdf]
+
+ChatGPT
+I’ll read the assessment to see what it asks for.
+
+ChatGPT
+I’ve reviewed your **Incubyte Event Ticket Booking System assessment**.
+
+It requires a full-stack application with:
+
+- React and Tailwind CSS frontend
+- REST API with JWT authentication
+- Persistent database
+- Admin event management
+- Ticket booking and cancellation
+- Test-driven development (TDD)
+- Git commit history, test reports and README
+- Complete AI chat history in the `prompts/` folder
+
+**Which would you like me to do?**
+
+1. Build the complete project from scratch.
+2. Create a step-by-step implementation roadmap.
+3. Design the architecture, database and API.
+4. Guide you through development using proper TDD commits.
+
+I'd recommend **Node.js + TypeScript + Express + PostgreSQL + React + Tailwind CSS** for this assessment.
+
+User
+1.
+
+ChatGPT
+I’ll start a fresh Git repository, check the assessment’s TDD and AI disclosure requirements, and build the app in tested increments. I’ll package the result as a Git bundle.
+
+ChatGPT
+I’m using Node.js, TypeScript, Express, React and Tailwind with a file-backed SQLite database. The assessment allows SQLite, and it keeps local setup simple. I’ll use expiring bearer tokens and test the booking rules against a real database file.
+
+ChatGPT
+Registration and login tests pass, including a check that users can’t grant themselves admin rights. The next three tests failed as expected before implementation. They cover event permissions, duplicate codes, search filters and seat changes.
+
+ChatGPT
+All 17 API tests pass. They cover competing bookings, price changes after purchase, and cancellation by the owner exactly once. I’ll now build the React interface and test the main user and admin flows in a browser.
+
+ChatGPT
+The main screens are in place. I’ll run the browser tests and inspect desktop and mobile screenshots. I also added a rule that blocks deletion of events with booking history so past purchases stay visible.
+
+ChatGPT
+The browser test passed for registration, search, booking, cancellation, admin edits and adding seats. I also checked the mobile layout. I spotted a risk with an admin form left open during a booking, so I’ll add a regression test and prevent stale edits from overwriting the new seat count.

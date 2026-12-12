@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  background: #f8f8f4;
+  color: #1c1c23;
+  font:
+    500 16px "Manrope Variable",
+    sans-serif;
+}
+main,
+nav {
+  width: min(1180px, 92%);
+  margin: auto;
+}
+main {
+  padding: 46px 0 80px;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #deded8;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+}
+strong,
+h1,
+h2 {
+  font-family: "Space Grotesk Variable", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+h1 {
+  font-size: clamp(34px, 5vw, 66px);
+  letter-spacing: -0.065em;
+  margin-bottom: 22px;
+}
+h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+p {
+  color: #656570;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+b,
+.logo,
+small {
+  color: #6541d6;
+}
+.logo {
+  transform: rotate(-24deg);
+}
+button,
+.tag {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 750;
+  padding: 11px 16px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+button:hover,
+.active {
+  background: #ede7ff;
+  color: #5535c0;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.dark {
+  background: #1b1b23;
+  color: white;
+  padding: 12px 22px;
+}
+.dark:hover:enabled {
+  background: #6946db;
+  color: white;
+}
+.outlineBtn,
+input {
+  background: white;
+  border: 1px solid #dcdce0;
+}
+input {
+  width: 100%;
+  min-width: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 500;
+}
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 750;
+  margin-top: 12px;
+}
+label input {
+  margin-top: 5px;
+}
+small {
+  font-size: 12px;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+article,
+dialog,
+.login {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e1e1dc;
+  overflow: hidden;
+  min-width: 0;
+}
+article:hover {
+  box-shadow: 0 8px 24px #1919330a;
+}
+.tag {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  background: white;
+  padding: 6px 13px;
+  font-size: 12px;
+}
+dialog {
+  width: min(440px, 94vw);
+  margin: auto;
+  padding: 24px;
+  overflow: auto;
+}
+dialog::backdrop {
+  background: #14132b88;
+  backdrop-filter: blur(4px);
+}
+.login {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+  max-width: 940px;
+  margin: 10vh auto;
+}
+.login section {
+  background: #b6a1ff;
+  padding: 48px 0;
+}
+.login section h1,
+.login section p {
+  padding: 0 36px;
+  margin: 0;
+  color: #191821;
+}
+.login form {
+  padding: 48px;
+}
+.stub {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 20px;
+}
+.stub svg.w-full {
+  border-radius: 12px;
+}
+@media (max-width: 767px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+  nav div {
+    order: 3;
+    width: 100%;
+    margin-top: 12px;
+  }
+  nav div button {
+    flex: 1;
+  }
+  main {
+    padding-top: 24px;
+  }
+  .login {
+    display: block;
+  }
+  .login form {
+    padding: 28px;
+  }
+  .stub {
+    display: grid;
+    gap: 12px;
+  }
+  button,
+  .dark {
+    padding: 10px;
+    font-size: 13px;
+  }
+  input {
+    padding: 10px;
+    font-size: 16px;
+  }
+  article button {
+    padding: 10px 14px;
+  }
+}
